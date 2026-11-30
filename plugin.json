@@ -1,0 +1,17 @@
+{
+  "name": "Corpsegnawer",
+  "manufacturer": "Corpsesoniq",
+  "version": "1.0.6",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "CgNw",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/corpsegnawer-arm32.so",
+  "file64": "VST/corpsegnawer-arm64.so",
+  "description": "Corpsegnawer: a distortion pedal modelled part by part on the 1978 rodent-named original. A slow op-amp driven to 67 dB, two silicon diodes clipping hard to ground, and a filter that works backwards. Distortion, Filter, Volume and a footswitch.",
+  "author": "Corpsesoniq",
+  "url": "",
+  "license": "MIT"
+}
