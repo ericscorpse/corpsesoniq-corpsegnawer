@@ -4,6 +4,8 @@ A distortion pedal for the Akai MPC, modelled part by part on the 1978 box that 
 rodent. Three controls and a footswitch, as on the original: **DISTORTION**, **FILTER**, **VOLUME**
 - plus a clipping switch, and a display the real one never had.
 
+![Corpsegnawer](docs/screenshot.png)
+
 The name and the artwork are ours. The circuit is not a secret and never was - it has been published,
 analysed and cloned for forty years - but the name and the graphics on the real one belong to its
 makers, so this wears its own.
@@ -164,6 +166,14 @@ puts it anyway. They are kept for the next face that needs them.
 the top strip for the switch. A pedal has neither: the marking is silkscreened on the enclosure and
 the setting is read off the pointer. The display names the control and shows its value while it is
 being turned, so the numbers were saying it twice.
+
+## Installing
+
+Copy the plugin folder into a `VST2 Plugins` folder on a drive. The zip attached to each release
+contains both arm32 and arm64 builds, so it runs on Gen1 and Gen2 hardware.
+
+Needs MPC OS 3.10.1 or later, with External plugin support switched on under
+Preferences → Enhancements (Beta).
 
 ## Building
 
