@@ -1,3 +1,4 @@
+<img width="1280" height="800" alt="Remote Screen 2026-11-30 15 10 36" src="https://github.com/user-attachments/assets/0bf70b20-9ceb-4be9-90f8-8f22ca690516" />
 # Corpsegnawer
 
 A distortion pedal for the Akai MPC, modelled part by part on the 1978 box that gets named after a
